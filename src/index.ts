@@ -5,7 +5,7 @@ config();
 
 const app = new App({
     token: process.env.BOT_TOKEN!,
-    signingSecret: process.env.SIGNING_SECRET!,
+    signingSecret: process.env.SLACK_SIGNING_SECRET!,
 });
 
 (async () => {
