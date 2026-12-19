@@ -1,0 +1,8 @@
+Very simple Slack bot for #advent!
+Features:
+- channel join Welcomer
+- response to keyword (meow)
+- /dicey slash command (random dice roll)
+
+Demo: https://hackclub.enterprise.slack.com/archives/C0A8LE4N4AK
+Used to make? My own two hands and the Slack API docs
